@@ -1,0 +1,8 @@
+{
+  "formatVersion": 1,
+  "name": "apk",
+  "version": "0.1.0",
+  "summary": "ReqPack wrapper plugin for Alpine apk",
+  "description": "Thin ReqPack Lua wrapper plugin for Alpine apk packages and local .apk artifacts",
+  "license": "MIT"
+}
